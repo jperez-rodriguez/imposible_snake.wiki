@@ -41,6 +41,7 @@ Convenciones de nombres, tipo de estructuras utilizadas y documentación interna
 
 ### 2.6 Toolkits utilizados en el desarrollo
 Referencias a toolkits utilizados y versiones necesarias.
+
 ---
 
 ## 3. Bitácora de Desarrollo
