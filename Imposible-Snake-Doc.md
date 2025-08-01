@@ -46,11 +46,11 @@ Referencias a toolkits utilizados y versiones necesarias.
 
 ## 3. Bitácora de Desarrollo
 
-- **Fecha:**  
-- **Cambios realizados:**  
-- **Problemas encontrados:**  
+- **Fecha:**  01/08/2025
+- **Cambios realizados:**  Desarrollo y pruebas completadas del módulo Sound Manager. Creación módulo Controller y programación de la secuencia de incializadión del juego junto con el Start Menu. 
+- **Problemas encontrados:**  Dependencias cruzadas con el antiguo Sound Manager. Refactorizado y eliminada la lvlib anterior. 
 - **Decisiones tomadas:**  
-- **Pendientes / ideas futuras:**  
+- **Pendientes / ideas futuras:**  Siguiente desarrollo a tomar es la creación de la jerarquía de clases que incluyen el Board Game y los Game elements.
 
 ---
 
