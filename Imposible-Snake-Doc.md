@@ -39,6 +39,8 @@ Estructura de carpetas y proyecto, principales VIs y comunicación entre módulo
 ### 2.5 Estilo de desarrollo
 Convenciones de nombres, tipo de estructuras utilizadas y documentación interna.
 
+### 2.6 Toolkits utilizados en el desarrollo
+Referencias a toolkits utilizados y versiones necesarias.
 ---
 
 ## 3. Bitácora de Desarrollo
